@@ -1,0 +1,82 @@
+Market scout agent app features are broken down into individual components—implement one fully before the next for hackathon efficiency. Each includes purpose, UI/UX, and core logic using your Gemini/CrewAI/Streamlit stack.
+
+Component 1: Query Input Form
+Purpose: Capture market research request with validation.
+
+Single text input: "Enter market/product (e.g., EV scooters India 2026)"
+
+Dropdowns: Location (India/Guntur/Global), Timeframe (Latest/2026/YTD)
+
+Submit button with loading state
+
+Error handling: Min 3 words, no special chars
+Streamlit: st.text_input(), st.selectbox(), st.button()
+
+Component 2: Progress Tracker
+Purpose: Show agent execution in real-time (judges love transparency).
+
+Progress bar (0-100%) with phases: "Researching...", "Analyzing...", "Generating..."
+
+Live log pane: Agent thoughts/actions (CrewAI verbose mode)
+
+ETA timer (fake it: 2-3 min total)
+Streamlit: st.progress(), st.text_area() (auto-updates)
+
+Component 3: Market Overview Panel
+Purpose: High-level stats at top of report.
+
+Market size (₹ Cr/USD Bn) + YoY growth %
+
+Key drivers/risks (3 bullet points)
+
+TAM/SAM/SOM breakdown pie chart
+Data: Researcher agent scrapes Statista/Reports → Gemini summarizes
+
+Component 4: Competitor Analysis Table
+Purpose: Side-by-side comparison (table beats paragraphs).
+
+5 columns: Brand, Market Share, Strengths, Weaknesses, Pricing
+
+Top 5 competitors ranked by revenue/mentions
+
+Color-coded: Green=opportunity gaps, Red=dominant players
+Streamlit: st.dataframe() with styling
+
+Component 5: Pricing Intelligence
+Purpose: Find profitable pricing sweet spots.
+
+Price range histogram (₹10k-₹50k segments)
+
+Competitor matrix: Low/Mid/Premium tiers
+
+Recommended price: "Enter at ₹28,500 (15% below avg)"
+Logic: Analyst agent parses ₹ from web data
+
+Component 6: Sentiment Gauge
+Purpose: Customer perception score.
+
+Gauge chart: 0-100 (e.g., "72/100 - Positive")
+
+Breakdown: News (80), Social (65), Reviews (75)
+
+Top 3 sentiments: "Battery life" (4.2⭐), "Service" (3.8⭐)
+Sources: NewsAPI + X/Reddit mentions via search tool
+
+Component 7: Opportunity Radar
+Purpose: Actionable recommendations.
+
+3 Opportunity Cards: "Underserved rural segment", "Battery subscription model"
+
+Confidence scores: 87% likelihood of 20% market share
+
+Next steps: "Validate with 50 customer calls"
+Gemini: Synthesizes all prior data into strategies
+
+Component 8: Export & Share
+Purpose: Professional deliverables.
+
+Download: PDF report, CSV data, PNG visuals
+
+Share link: Unique URL with cached results (Streamlit sharing)
+
+Email summary button (SMTP or Resend API)

@@ -1,0 +1,77 @@
+┌─────────────────┐    ┌──────────────────┐    ┌──────────────────┐
+│   Streamlit UI  │◄──►│   API Gateway    │◄──►│  Agent Orchestrator│
+│                 │    │  (FastAPI)       │    │    (CrewAI)       │
+│ • Query Input   │    │                  │    │                  │
+│ • Progress Bar  │    │ • Rate Limiting  │    │ • Task Queue     │
+│ • Results Dash  │    │ • Auth/Cache     │    │ • Memory Mgmt    │
+└─────────────────┘    └──────────────────┘    └──────────────────┘
+                              │                           │
+                ┌─────────────▼─────────────┐    ┌────────▼────────┐
+                │       Agent Crew          │    │   External APIs │
+                │                           │    │                 │
+                │ ┌──────────────┐         │◄──►│ • Serper (Search)│
+                │ │  Researcher  │◄┐        │    │ • NewsAPI       │
+                │ │  Fetches data│  │        │    │ • AlphaVantage  │
+                │ └─────┬───────┘  │        │    │ • ExchangeRate  │
+                │       │          │◄───────┘    └─────────────────┘
+                │ ┌─────▼──────┐  │                 
+                │ │  Analyst   │◄┼───Raw Data──────
+                │ │Trends/Pricing│  │                 
+                │ └─────┬──────┘  │                 
+                │       │          │                 
+                │ ┌─────▼──────┐  │                 
+                │ │  Reporter  │◄─┘                 
+                │ │Final Report│                    
+                │ └────────────┘                    
+                └─────────────────┘                  
+                              │                      
+                ┌─────────────▼─────────────┐        
+                │      Output Layer         │        
+                │                           │        
+                │ • Market Overview         │        
+                │ • Competitor Table        │        
+                │ • Pricing Charts          │        
+                │ • Sentiment Gauge         │        
+                │ • Opportunities           │        
+                │ • PDF/CSV Export          │        
+                └───────────────────────────┘        
+Layer Breakdown
+1. Presentation Layer (Streamlit)
+text
+Input Form → Progress Tracker → 8 Result Panels → Export
+2. API Gateway Layer (FastAPI)
+/scout endpoint receives query
+
+Validates + caches results
+
+Rate limits (hackathon demo protection)
+
+Serves JSON to Streamlit
+
+3. Agent Orchestration Layer (CrewAI Core)
+text
+CrewAI Flow:
+1. Researcher Agent → Serper/NewsAPI → Raw market data
+2. Analyst Agent → Parses trends, pricing, sentiment  
+3. Reporter Agent → Structured insights + recommendations
+4. Data Layer
+text
+Memory: ChromaDB (stores past queries)
+Cache: Redis (agent intermediate results)
+Output: JSON → Plotly Charts → PDF
+Data Flow (Single Query)
+text
+1. User: "EV scooters India 2026"
+2. Streamlit → FastAPI → CrewAI
+3. Researcher: 25 Serper calls → NewsAPI → Raw data
+4. Analyst: Parses ₹ prices, competitor lists, sentiment
+5. Reporter: 3-page executive report
+6. Streamlit: Charts + tables render instantly
+7. User: Downloads PDF
+Deployment Stack
+text
+Frontend: Streamlit (Vercel/Streamlit Cloud)
+Backend: FastAPI (Render Railway)
+APIs: Gemini + Serper (serverless)
+Database: ChromaDB (local for hackathon)
+Total components: 4 layers × 8 features = 32 modular pieces. Build vertically (one full column first) for incremental demos!

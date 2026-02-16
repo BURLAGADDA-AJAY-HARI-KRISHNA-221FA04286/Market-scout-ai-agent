@@ -1,0 +1,146 @@
+[
+  {
+    "query": "tell me about ola",
+    "location": "India",
+    "timeframe": "Latest",
+    "timestamp": "2026-02-12T08:33:07.285503",
+    "last_used": "2026-02-12T08:33:07.285554",
+    "count": 1
+  },
+  {
+    "query": "about hcl company",
+    "location": "India",
+    "timeframe": "Latest",
+    "timestamp": "2026-02-11T22:08:44.939900",
+    "last_used": "2026-02-11T22:08:44.939924",
+    "count": 1
+  },
+  {
+    "query": "give about ola",
+    "location": "India",
+    "timeframe": "Latest",
+    "timestamp": "2026-02-11T21:58:34.984887",
+    "last_used": "2026-02-11T21:58:34.984941",
+    "count": 1
+  },
+  {
+    "query": "tell me about open ai",
+    "location": "India",
+    "timeframe": "Latest",
+    "timestamp": "2026-02-11T21:29:34.944194",
+    "last_used": "2026-02-11T21:29:34.944207",
+    "count": 1
+  },
+  {
+    "query": "give about gemini ai",
+    "location": "India",
+    "timeframe": "Latest",
+    "timestamp": "2026-02-11T17:30:28.210558",
+    "last_used": "2026-02-11T17:30:28.210594",
+    "count": 1
+  },
+  {
+    "query": "tell me about gemini ai",
+    "location": "India",
+    "timeframe": "Latest",
+    "timestamp": "2026-02-11T17:02:27.238275",
+    "last_used": "2026-02-11T17:07:54.341863",
+    "count": 2
+  },
+  {
+    "query": "tell me about uber company",
+    "location": "India",
+    "timeframe": "Latest",
+    "timestamp": "2026-02-11T16:34:52.904699",
+    "last_used": "2026-02-11T16:34:52.904752",
+    "count": 1
+  },
+  {
+    "query": "qwen ai",
+    "location": "India",
+    "timeframe": "Latest",
+    "timestamp": "2026-02-11T16:17:27.777122",
+    "last_used": "2026-02-11T16:17:27.777190",
+    "count": 1
+  },
+  {
+    "query": "tesla",
+    "location": "Global",
+    "timeframe": "Last 7 Days",
+    "timestamp": "2026-02-11T15:46:14.497638",
+    "last_used": "2026-02-11T15:46:14.497678",
+    "count": 1
+  },
+  {
+    "query": "gve about anthropic",
+    "location": "India",
+    "timeframe": "Latest",
+    "timestamp": "2026-02-11T14:45:03.632427",
+    "last_used": "2026-02-11T14:45:03.632515",
+    "count": 1
+  },
+  {
+    "query": "open ai",
+    "location": "Global",
+    "timeframe": "Last 7 Days",
+    "timestamp": "2026-02-11T14:39:04.671114",
+    "last_used": "2026-02-11T22:34:10.646014",
+    "count": 5
+  },
+  {
+    "query": "Anthropic",
+    "location": "Global",
+    "timeframe": "Last 7 Days",
+    "timestamp": "2026-02-11T14:24:09.976511",
+    "last_used": "2026-02-11T14:58:31.812330",
+    "count": 2
+  },
+  {
+    "query": "stripe",
+    "location": "Global",
+    "timeframe": "Last 7 Days",
+    "timestamp": "2026-02-11T14:20:33.970006",
+    "last_used": "2026-02-11T14:20:33.970022",
+    "count": 1
+  },
+  {
+    "query": "tell me about bikes market",
+    "location": "India",
+    "timeframe": "Latest",
+    "timestamp": "2026-02-11T14:18:34.611674",
+    "last_used": "2026-02-11T14:18:34.611688",
+    "count": 1
+  },
+  {
+    "query": "uber",
+    "location": "Global",
+    "timeframe": "Last 7 Days",
+    "timestamp": "2026-02-11T14:16:55.911180",
+    "last_used": "2026-02-11T14:16:55.911196",
+    "count": 1
+  },
+  {
+    "query": "i want to buy a bike , my buget is under 1 lakhs , give me analysis of lateset model bikes and comparison of them and analyze which are best to buy",
+    "location": "India",
+    "timeframe": "Latest",
+    "timestamp": "2026-02-11T13:29:24.996407",
+    "last_used": "2026-02-11T13:29:24.996430",
+    "count": 1
+  },
+  {
+    "query": "ev scooters in india",
+    "location": "India",
+    "timeframe": "Latest",
+    "timestamp": "2026-02-11T12:08:03.516759",
+    "last_used": "2026-02-11T12:10:15.190003",
+    "count": 2
+  },
+  {
+    "query": "i want to buy a ola scooter , i want to know information about it",
+    "location": "India",
+    "timeframe": "Latest",
+    "timestamp": "2026-02-11T11:36:47.841543",
+    "last_used": "2026-02-11T11:55:37.469229",
+    "count": 6
+  }
+]

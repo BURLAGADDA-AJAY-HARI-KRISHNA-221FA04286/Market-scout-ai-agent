@@ -1,0 +1,87 @@
+1. System Requirements
+Functional Requirements
+ID	Feature	Input	Expected Output
+FR-01	Query Input	Text query, location, timeframe	Validated query object
+FR-02	Market Research	"EV scooters India 2026"	Raw data: news, competitors, pricing
+FR-03	Competitor Analysis	Market data	Top 5 competitors table
+FR-04	Pricing Intelligence	Competitor prices	Price histogram + recommendation
+FR-05	Sentiment Analysis	News/social data	0-100 score + key themes
+FR-06	Trend Forecasting	Historical data	Growth projection chart
+FR-07	Report Generation	All analysis	PDF executive summary
+FR-08	Export Options	Report data	PDF/CSV/PNG downloads
+Non-Functional Requirements
+text
+Performance: <3 min end-to-end response
+Scalability: 100 concurrent users
+Availability: 99.9% uptime
+Data Freshness: <24hr old sources
+Accuracy: 85%+ sentiment/market predictions
+Technical Requirements
+text
+Frontend: Streamlit 1.38+
+Backend: FastAPI 0.115+
+Agents: CrewAI 0.78+, LangChain-Google-GenAI 1.2+
+APIs: Gemini 1.5-flash, Serper, NewsAPI
+Database: ChromaDB (vector store)
+Deployment: Streamlit Cloud / Railway
+2. Expected Outputs (Per Component)
+Component 1: Market Overview
+text
+📊 Market Size: ₹15,200 Cr (2026 projection)
+📈 Growth: +28% YoY (2024-2026)
+🎯 TAM: ₹45,000 Cr | SAM: ₹22,000 Cr | SOM: ₹3,800 Cr
+🔑 Drivers: Govt EV subsidies, urban demand
+⚠️  Risks: Battery costs, import duties
+Component 2: Competitor Analysis
+text
+| Rank | Brand | Share | Strengths | Weaknesses | Price |
+|------|-------|-------|-----------|------------|--------|
+| 1 | Ola | 42% | Network | Service | ₹1.45L |
+| 2 | Ather| 28% | Battery | Range | ₹1.75L |
+| 3 | Hero | 15% | Price | Features| ₹1.15L |
+Component 3: Pricing Intelligence
+text
+💰 Current Range: ₹1.15L - ₹2.05L
+📊 Avg Price: ₹1.52L
+🎯 Recommended: ₹1.32L (13% discount)
+📈 Price Histogram: [Low/Mid/Premium bars]
+Component 4: Sentiment Analysis
+text
+📊 Overall Score: 78/100 (Positive)
+📰 News: 82/100
+💬 Social: 74/100
+⭐ Reviews: 4.1/5
+🔥 Top Issues: "Charging time" (32%)
+👍 Top Praise: "Smooth ride" (41%)
+Component 5: Opportunity Radar
+text
+🎯 Opportunity 1: Rural expansion (87% confidence)
+💡 Gap: Tier-2 cities underserved
+💰 Potential: +₹2,800 Cr revenue
+
+🎯 Opportunity 2: Subscription batteries (76%)
+💡 Gap: High upfront costs
+💰 Potential: +18% margins
+3. API Integration Requirements
+text
+GEMINI_API_KEY → gemini-1.5-flash (analysis)
+SERP_API_KEY → 25 searches/query (research)
+NEWSAPI_KEY → 20 articles (sentiment)
+4. Success Criteria (Hackathon Judging)
+text
+✅ Demo completes in <3 min
+✅ Real-time data from 3+ sources  
+✅ 5+ visualizations render correctly
+✅ PDF export works
+✅ Handles "AI tools Guntur" edge case
+✅ Agents show reasoning (progress logs)
+5. File Structure
+text
+market_scout/
+├── app.py (Streamlit frontend)
+├── agents.py (CrewAI agents/tasks)
+├── tools.py (API wrappers)
+├── components/ (8 output components)
+├── outputs/ (PDF/CSV exports)
+├── .env (API keys)
+└── requirements.txt
